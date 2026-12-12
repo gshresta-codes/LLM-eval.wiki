@@ -1,6 +1,6 @@
 # Slice 3: Metrics, code-based checks and run comparison
 
-> **Status:** In review · **PR:** [#4](https://github.com/gshresta-codes/LLM-eval/pull/4) · **Verification:** PASS
+> **Status:** Merged 2026-12-12 · **PR:** [#4](https://github.com/gshresta-codes/LLM-eval/pull/4) · **Verification:** PASS
 
 The statistics the plan asks for, plus cheap deterministic checks and a LangSmith-style side-by-side comparison. Standard library only.
 

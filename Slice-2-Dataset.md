@@ -1,6 +1,6 @@
 # Slice 2: A larger, sliced dataset (plan Week 2)
 
-> **Status:** In review · **PR:** [#3](https://github.com/gshresta-codes/LLM-eval/pull/3) · **Verification:** PASS
+> **Status:** Merged 2026-12-12 · **PR:** [#3](https://github.com/gshresta-codes/LLM-eval/pull/3) · **Verification:** PASS
 
 Grows the dataset from 20 trivia questions (all of which passed) to 240 items in 8 slices of 30, so that models can fail and the differences between them show. At 240 items the 95% CI on a pass rate is about ±6 points, against ±17 at 20.
 

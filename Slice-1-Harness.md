@@ -1,6 +1,6 @@
 # Slice 1: Harness fixes (plan Week 1)
 
-> **Status:** In review · **PR:** [#2](https://github.com/gshresta-codes/LLM-eval/pull/2) · **Verification:** PASS
+> **Status:** Merged 2026-12-12 · **PR:** [#2](https://github.com/gshresta-codes/LLM-eval/pull/2) · **Verification:** PASS
 
 Fixes the issues a reviewer would hit first: a broken scorer, settings that can only be changed by editing code, results that don't say how they were produced, and a judge whose unreadable replies could count as passes.
 

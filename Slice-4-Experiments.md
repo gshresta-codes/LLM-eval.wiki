@@ -1,6 +1,6 @@
 # Slice 4: Systems, baselines and the experiment runner (plan Week 4)
 
-> **Status:** In review · **PR:** [#5](https://github.com/gshresta-codes/LLM-eval/pull/5) · **Verification:** PASS
+> **Status:** Merged 2026-12-12 · **PR:** [#5](https://github.com/gshresta-codes/LLM-eval/pull/5) · **Verification:** PASS
 
 Turns "one model scored once" into a ranked spread of systems, from a floor near 0% up to the strongest model, all on the same items with the same judge, repeated for stability.
 

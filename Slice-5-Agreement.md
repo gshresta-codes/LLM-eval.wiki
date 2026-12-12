@@ -1,6 +1,6 @@
 # Slice 5: Judge vs human agreement study (plan Week 3)
 
-> **Status:** In review · **PR:** [#6](https://github.com/gshresta-codes/LLM-eval/pull/6) · **Verification:** PASS
+> **Status:** Merged 2026-12-12 · **PR:** [#6](https://github.com/gshresta-codes/LLM-eval/pull/6) · **Verification:** PASS
 
 Answers "can we trust the automated grader?" with numbers, by comparing judge setups against blind human labels.
 

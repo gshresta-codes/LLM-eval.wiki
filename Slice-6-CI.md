@@ -1,6 +1,6 @@
 # Slice 6: CI/CD — three GitHub Actions jobs
 
-> **Status:** In review · **PR:** [#7](https://github.com/gshresta-codes/LLM-eval/pull/7) · **Verification:** FAIL, now fixed
+> **Status:** Merged 2026-12-12 · **PR:** [#7](https://github.com/gshresta-codes/LLM-eval/pull/7) · **Verification:** FAIL, now fixed
 
 Turns the eval into a guardrail: a change that makes the system worse gets blocked. The jobs run from cheap and frequent to slow and rare.
 

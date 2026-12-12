@@ -2,17 +2,17 @@
 
 Can a cheaper model, or a stricter prompt, replace Llama 3.3 70B for a Q&A assistant? And can an LLM judge replace manual review? The project is being rebuilt to answer those questions one slice per pull request. Each slice page has what changed, its acceptance criteria and the independent verification report.
 
-**Progress:** 1 of 10 slices merged.
+**Progress:** 7 of 10 slices merged.
 
 | Slice | Status | PR | Verification |
 | --- | --- | --- | --- |
 | [Slice 0: Foundation](Slice-0-Foundation) | Merged 2026-12-12 | [#1](https://github.com/gshresta-codes/LLM-eval/pull/1) | PASS |
-| [Slice 1: Harness fixes (plan Week 1)](Slice-1-Harness) | In review | [#2](https://github.com/gshresta-codes/LLM-eval/pull/2) | PASS |
-| [Slice 2: A larger, sliced dataset (plan Week 2)](Slice-2-Dataset) | In review | [#3](https://github.com/gshresta-codes/LLM-eval/pull/3) | PASS |
-| [Slice 3: Metrics, code-based checks and run comparison](Slice-3-Metrics) | In review | [#4](https://github.com/gshresta-codes/LLM-eval/pull/4) | PASS |
-| [Slice 4: Systems, baselines and the experiment runner (plan Week 4)](Slice-4-Experiments) | In review | [#5](https://github.com/gshresta-codes/LLM-eval/pull/5) | PASS |
-| [Slice 5: Judge vs human agreement study (plan Week 3)](Slice-5-Agreement) | In review | [#6](https://github.com/gshresta-codes/LLM-eval/pull/6) | PASS |
-| [Slice 6: CI/CD — three GitHub Actions jobs](Slice-6-CI) | In review | [#7](https://github.com/gshresta-codes/LLM-eval/pull/7) | FAIL, now fixed |
+| [Slice 1: Harness fixes (plan Week 1)](Slice-1-Harness) | Merged 2026-12-12 | [#2](https://github.com/gshresta-codes/LLM-eval/pull/2) | PASS |
+| [Slice 2: A larger, sliced dataset (plan Week 2)](Slice-2-Dataset) | Merged 2026-12-12 | [#3](https://github.com/gshresta-codes/LLM-eval/pull/3) | PASS |
+| [Slice 3: Metrics, code-based checks and run comparison](Slice-3-Metrics) | Merged 2026-12-12 | [#4](https://github.com/gshresta-codes/LLM-eval/pull/4) | PASS |
+| [Slice 4: Systems, baselines and the experiment runner (plan Week 4)](Slice-4-Experiments) | Merged 2026-12-12 | [#5](https://github.com/gshresta-codes/LLM-eval/pull/5) | PASS |
+| [Slice 5: Judge vs human agreement study (plan Week 3)](Slice-5-Agreement) | Merged 2026-12-12 | [#6](https://github.com/gshresta-codes/LLM-eval/pull/6) | PASS |
+| [Slice 6: CI/CD — three GitHub Actions jobs](Slice-6-CI) | Merged 2026-12-12 | [#7](https://github.com/gshresta-codes/LLM-eval/pull/7) | FAIL, now fixed |
 | [Slice 7: Error analysis (plan Week 5)](Slice-7-Errors) | In review | [#8](https://github.com/gshresta-codes/LLM-eval/pull/8) | PASS |
 | [Slice 8: Dataset and scorer integration](Slice-8-Integration) | In review | [#9](https://github.com/gshresta-codes/LLM-eval/pull/9) | PASS |
 | [Slice 9: README rewrite (plan Week 5)](Slice-9-README) | In review | [#10](https://github.com/gshresta-codes/LLM-eval/pull/10) | FAIL, now fixed |
