@@ -1,6 +1,6 @@
 # Slice 12: Settle the cost bar and how cost is measured
 
-> **Status:** In review · **PR:** [#18](https://github.com/gshresta-codes/LLM-eval/pull/18) · **Verification:** Not verified yet
+> **Status:** Merged 2026-12-15 · **PR:** [#18](https://github.com/gshresta-codes/LLM-eval/pull/18) · **Verification:** Not verified yet
 
 The cost bar was 50%, and at list prices the switch from gpt-oss-120b to gpt-oss-20b saves about 49% with the same number of tokens. Relaxing the bar after seeing results is the change pre-committed criteria exist to prevent, so this slice settles it now, before any pilot or main run: the bar is 40%, with a written reason, and the cost method is fixed in code. `summarize.py` now prices every system from committed list prices, shows cost per 1,000 queries and per 1,000 correct answers, and ends with a plain recommendation: switch, keep gpt-oss-120b, or not decided yet.
 
