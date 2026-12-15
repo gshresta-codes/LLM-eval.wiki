@@ -1,6 +1,6 @@
 # Slice 9: README rewrite (plan Week 5)
 
-> **Status:** In review · **PR:** [#10](https://github.com/gshresta-codes/LLM-eval/pull/10) · **Verification:** FAIL, now fixed
+> **Status:** Merged 2026-12-13 · **PR:** [#10](https://github.com/gshresta-codes/LLM-eval/pull/10) · **Verification:** FAIL, now fixed
 
 The README now opens with the decision the eval answers, not with setup steps. It follows the structure the plan lays out.
 

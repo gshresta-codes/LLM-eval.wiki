@@ -1,6 +1,6 @@
 # Slice 7: Error analysis (plan Week 5)
 
-> **Status:** In review · **PR:** [#8](https://github.com/gshresta-codes/LLM-eval/pull/8) · **Verification:** PASS
+> **Status:** Merged 2026-12-13 · **PR:** [#8](https://github.com/gshresta-codes/LLM-eval/pull/8) · **Verification:** PASS
 
 Turns a score into an explanation. You read every failure of the 8B and 70B systems, tag each with one category, and report the counts.
 

@@ -1,6 +1,6 @@
 # Slice 8: Dataset and scorer integration
 
-> **Status:** In review · **PR:** [#9](https://github.com/gshresta-codes/LLM-eval/pull/9) · **Verification:** PASS
+> **Status:** Merged 2026-12-13 · **PR:** [#9](https://github.com/gshresta-codes/LLM-eval/pull/9) · **Verification:** PASS
 
 The dataset (Slice 2) and the scorers (Slices 1 and 3) were built in parallel. This slice makes them agree, and fixes the shuffled baseline for items where "I don't know" is the right answer.
 
