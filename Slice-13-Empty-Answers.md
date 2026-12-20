@@ -1,6 +1,6 @@
 # Slice 13: Empty answers and the token limit
 
-> **Status:** In review · **PR:** [#19](https://github.com/gshresta-codes/LLM-eval/pull/19) · **Verification:** Not verified yet
+> **Status:** Merged 2026-12-20 · **PR:** [#19](https://github.com/gshresta-codes/LLM-eval/pull/19) · **Verification:** Not verified yet
 
 On gpt-oss, `max_tokens` covers the model's reasoning and its visible answer together. A long reasoning step can use the whole limit and leave the answer blank, and a blank answer is scored as a fail. Without a count, that drop in pass rate would look like worse answers. This slice makes empty and cut-off answers visible before the pilot run: every result row records why the model stopped, `summarize.py` counts empty answers and answers that hit the limit for every system and warns when there are any, and the CI gate warns too, without failing. The `abl-max256` ablation is kept, and its description now says what it measures on a reasoning model.
 
